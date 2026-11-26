@@ -9,7 +9,7 @@
   // `wrangler secret put` in production and in .dev.vars locally (never committed).
   "vars": {
     "ODOO_URL": "https://CHANGE-ME.odoo.com",
-    "ODOO_DB": "CHANGE-ME",
+    "ODOO_DB": "linestra",
     "ODOO_USERNAME": "",
     // "json2" for Odoo 19+, "jsonrpc" for Odoo 14-18 (then ODOO_USERNAME is required)
     "ODOO_PROTOCOL": "json2"
